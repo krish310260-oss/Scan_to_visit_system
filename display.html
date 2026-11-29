@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Lobby TV</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="nav"></div>
+  <main class="tv-page">
+    <div class="page-head">
+      <div>
+        <h1>Lobby TV</h1>
+        <p>Preview of the reception screen. New check-ins play here instantly.</p>
+      </div>
+    </div>
+
+    <div class="tv-wrap">
+      <div class="tv" id="tv">
+        <div class="tv-bar"><span class="live">Client Office</span><span id="clock"></span></div>
+        <div class="tv-body" id="screen"></div>
+      </div>
+      <div class="stand"></div>
+    </div>
+
+    <div class="tvctl">
+      <button class="btn-dark" id="fs">Fullscreen</button>
+      <span class="link-edit">
+        <input class="field" id="linkInput" type="url" placeholder="QR link, e.g. http://192.168.1.5:8000/index.html">
+        <button class="pick" id="linkSave" type="button">Save QR link</button>
+      </span>
+      <small id="qrHint"></small>
+    </div>
+
+    <section class="status-wrap">
+      <div class="status-head">
+        <h2>Visitor status</h2>
+        <button class="btn-red" id="clearAll">Delete all</button>
+      </div>
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr><th>Name</th><th>Mobile</th><th>Type</th><th>Photos</th><th>Visits</th><th>Consent</th><th>Last visit</th><th></th></tr>
+          </thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <script src="js/vendor/qrcode.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/display.js"></script>
+</body>
+</html>
